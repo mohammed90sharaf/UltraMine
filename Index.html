@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultra Mine | سرور ماینکرفت فارسی</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-grid"></div>
+<div class="glow glow1"></div>
+<div class="glow glow2"></div>
+<div class="announce" id="announceBar">🔥 <span id="announceText">فصل ۴ Ultra Mine باز شد</span></div>
+<header class="navbar">
+<div class="logo"><div class="cube"></div><div><div class="logo-title">ULTRA MINE</div><div class="logo-sub">اولترا ماین | ماینکرفت فارسی</div></div></div>
+<nav class="links" id="navLinks">
+<a href="#home">خانه</a>
+<a href="#modes">حالت‌ها</a>
+<a href="#leader">برترین‌ها</a>
+<a href="#shop">فروشگاه</a>
+<a href="#rules">قوانین</a>
+</nav>
+<div class="nav-actions">
+<span class="online-badge"><span class="dot"></span> <b id="onlineCount">1,248</b> آنلاین</span>
+<span id="authArea"></span>
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+</div>
+</header>
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="tag">⚡نسخه 1.8.9تا 1.21.11 | بدون لگ | انتی چیت  قوی</div>
+<h1>ULTRA <span>MINE</span></h1>
+<p class="hero-desc">بزرگ‌ترین سرور فارسی ماینکرفت. بقا، اس ام پی، بدوارز و کریت، </p>
+<div class="ip-box"><span>آی‌پی سرور:</span><b id="serverIp">play.ultramine.ir</b><button class="btn btn-copy" onclick="copyIp()">کپی</button></div>
+<div class="ip-box"><span>آی‌پی عددی:</span><b id="serverIp">به زودی</b><button class="btn btn-copy" onclick="copyIp()">کپی</button></div>
+<div class="hero-btns">
+<a href="#shop" class="btn btn-big-neon">🛒 فروشگاه و پرداخت</a>
+<button class="btn btn-big-ghost" onclick="openPanel()">👤 پنل کاربری / مدیریت</button>
+</div>
+<div class="hero-stats"><div><b>+12K</b><span>بازیکن</span></div><div><b>99%</b><span>آپتایم</span></div><div><b>🎫 پشتیبانی</b><span>تیکت 24 ساعته</span></div></div>
+</div>
+<div class="hero-visual"><div class="big-block">⛏️</div><div class="float-card c1">🏝️ SMP</div><div class="float-card c2">🛏️ BedWars(به زودی)</div><div class="float-card c3">⚔️ Survival(به زودی)</div></div>
+</section>
+<section class="section" id="modes">
+<h2>🎮 حالت‌های بازی</h2><p class="sub">یک اکانت، چهار دنیا</p>
+<div class="cards">
+<div class="card"><div class="icon">⛏️</div><h3>(به زودی)بقا Survival</h3><p>شغل، کلن، اقتصاد و فروشگاه پلیرها.</p><span class="players">🟢 0 آنلاین</span></div>
+<div class="card featured"><div class="icon">🏝️</div><h3>اس ام پی SMP</h3><p>جزیره‌ات را بساز و رتبه اول شو.</p><span class="players">🟢 16 آنلاین</span></div>
+<div class="card"><div class="icon">🛏️</div><h3>(به زودی)بدوارز BedWars</h3><p>تیمی و سولو، تورنمنت جمعه‌ها.</p><span class="players">🟢 0 آنلاین</span></div>
+<div class="card"><div class="icon">🎨</div><h3>(به زودی)کریتیو Creative</h3><p>زمین رایگان و WorldEdit.</p><span class="players">🟢 0 آنلاین</span></div>
+</div>
+</section>
+<section class="section" id="leader">
+<h2>💂‍♂️ ادمین ها</h2><p class="sub">ادمین ها</p>
+<div class="leader-box"><table class="tbl"><thead><tr><th>رتبه</th><th>ادمین ها</th><th>نقش</th></tr></thead><tbody id="leaderBody"></tbody></table></div><section class="section shop" id="shop">
+<h2>🛒 فروشگاه Ultra Mine</h2><p class="sub">سفارش ثبت می‌شود و توسط تیم فروشگاه تایید می‌شود</p>
+<div class="cards">
+<div class="card price"><h3>VIP</h3><div class="price-num">89,000 <small>تومان</small></div><ul><li>✅ کیت هفتگی VIP</li><li>✅ تگ [VIP] در چت</li><li>✅ صف ورود ویژه</li></ul><button class="btn btn-neon full" onclick="buyRank('VIP')">خرید + پرداخت</button></div>
+<div class="card price hot"><div class="hot-label">پرفروش 🔥</div><h3>MVP</h3><div class="price-num">189,000 <small>تومان</small></div><ul><li>✅ همه امکانات VIP</li><li>✅ فلای در لابی</li><li>✅ کیت ماهانه MVP</li></ul><button class="btn btn-big-neon full" onclick="buyRank('MVP')">خرید + پرداخت</button></div>
+<div class="card price"><h3>LEGEND</h3><div class="price-num">349,000 <small>تومان</small></div><ul><li>✅ همه امکانات MVP</li><li>✅ فلای در Survival</li><li>✅ پت اختصاصی</li></ul><button class="btn btn-neon full" onclick="buyRank('LEGEND')">خرید + پرداخت</button></div>
+</div>
+</section>
+<section class="section" id="rules">
+<h2>📜 قوانین سرور</h2><p class="sub"></p>
+<div class="rules-grid" id="rulesGrid"></div>
+</section>
+<footer><b>ULTRA MINE © 2026</b><p>discord.gg/ultramine | @UltraMine_IR</p></footer>
+<div class="modal" id="authModal"><div class="modal-box">
+<button class="close" onclick="closeAuth()">✕</button>
+<h2>👤 ورود به Ultra Mine</h2>
+<p class="hint">Creator سایت: <b>UltraMine</b> — با این اسم ثبت‌نام کن تا Creator بشی</p>
+<div class="tabs"><button id="tabLogin" class="active" onclick="switchTab('login')">ورود</button><button id="tabRegister" onclick="switchTab('register')">ثبت‌نام</button></div>
+<div id="formLogin"><input id="loginUser" placeholder="یوزرنیم انگلیسی"><input id="loginPass" type="password" placeholder="رمز عبور"><button class="btn btn-big-neon full" onclick="doLogin()">ورود</button></div>
+<div id="formRegister" style="display:none"><input id="regUser" placeholder="یوزرنیم انگلیسی"><input id="regPass" type="password" placeholder="رمز"><input id="regPass2" type="password" placeholder="تکرار رمز"><button class="btn btn-big-neon full" onclick="doRegister()">ساخت اکانت</button></div>
+<p class="msg" id="authMsg"></p>
+</div></div>
+<div class="modal panel-modal" id="panelModal"><div class="panel-box">
+<div class="panel-head"><div><b id="panelUserName">پنل</b> <span id="panelRoleBadge"></span></div><button class="close" onclick="closePanel()">✕</button></div>
+<div class="panel-wrap"><div class="panel-side" id="panelSide"></div><div class="panel-content" id="panelContent"></div></div>
+</div></div>
+<div id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
